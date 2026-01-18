@@ -1,0 +1,6 @@
+npm i react-router-dom
+npm i bootstrap
+npm i gojs gojs-react
+
+npm i socket.io-client
+npm i socket.io-client nanoid
